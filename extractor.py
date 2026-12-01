@@ -5,16 +5,32 @@ from datetime import date, timedelta
 #forming the database
 con = sqlite3.connect("ABSA.db")
 cur = con.cursor()
-cur.execute("""
+cur.executescript("""
+    DROP TABLE IF EXISTS rawdata;
+    DROP TABLE IF EXISTS workingdata;
+    DROP TABLE IF EXISTS finaldata;
+
     CREATE TABLE IF NOT EXISTS rawdata (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
-        review TEXT NOT NULL,
-        rating TEXT NOT NULL,
-        date TEXT NOT NULL
+        review TEXT,
+        rating TEXT,
+        date TEXT
+    );
+    
+    CREATE TABLE IF NOT EXISTS workingdata (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        section TEXT,
+        review TEXT,
+        scores TEXT
+    );
+    
+    CREATE TABLE IF NOT EXISTS finaldata (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        section TEXT,
+        averagereview,
+        averagescore
     )
 """)
-cur.execute("DELETE FROM rawdata")
-cur.execute("DELETE FROM sqlite_sequence WHERE name = 'rawdata'")
 con.commit()
 
 #scraping from yelp
