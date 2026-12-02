@@ -4,15 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6cebb4c5-7b62-4f2e-b926-7a478e1549ab" name="Changes" comment="Model training succeeded I believe; however, it is all pre made stuff. I'll go again with a self-made database. ABSA DB is on there and I finished writing my whole pipeline, I should have more complete by next weeek.">
-      <change afterPath="$PROJECT_DIR$/Data/changelog.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Data/spanclasses.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/categorizer.py" afterDir="false" />
+    <list default="true" id="6cebb4c5-7b62-4f2e-b926-7a478e1549ab" name="Changes" comment="categorizer.py created and working, need to implement it into processor and make changes to dataset. Also got Ollama working">
+      <change afterPath="$PROJECT_DIR$/Testing And Debugging/configscripts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/exporter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ABSA.db" beforeDir="false" afterPath="$PROJECT_DIR$/ABSA.db" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ABSAModelTraining.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ABSA.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data/changelog.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Data/changelog.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data/spanclasses.json" beforeDir="false" afterPath="$PROJECT_DIR$/Data/spanclasses.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/categorizer.py" beforeDir="false" afterPath="$PROJECT_DIR$/categorizer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/extractor.py" beforeDir="false" afterPath="$PROJECT_DIR$/extractor.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/processor.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -42,6 +44,15 @@
     &quot;accountId&quot;: &quot;bcbed070-e705-4447-9415-59a2c25f596c&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <hideBySeverity>
+      <option value="11" />
+      <option value="14" />
+      <option value="15" />
+      <option value="16" />
+    </hideBySeverity>
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -55,7 +66,11 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.ABSAModelTraining.executor": "Run",
     "Python.categorizer.executor": "Run",
+    "Python.configscripts.executor": "Run",
+    "Python.exporter.executor": "Run",
     "Python.extractor.executor": "Run",
+    "Python.frontend.executor": "Run",
+    "Python.main.executor": "Run",
     "Python.processor.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -67,6 +82,10 @@
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Joseph\Documents\ABSAScraper\Data" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Joseph\Documents\ABSAScraper\Data" />
+      <recent name="C:\Users\Joseph\Documents\ABSAScraper\Testing And Debugging" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -116,7 +135,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795404117620</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="categorizer.py created and working, need to implement it into processor and make changes to dataset. Also got Ollama working">
+      <option name="closed" value="true" />
+      <created>1796092004869</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796092004869</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -134,6 +161,7 @@
     <MESSAGE value="Started the project" />
     <MESSAGE value="Model training failed but im uploading the script for training" />
     <MESSAGE value="Model training succeeded I believe; however, it is all pre made stuff. I'll go again with a self-made database. ABSA DB is on there and I finished writing my whole pipeline, I should have more complete by next weeek." />
-    <option name="LAST_COMMIT_MESSAGE" value="Model training succeeded I believe; however, it is all pre made stuff. I'll go again with a self-made database. ABSA DB is on there and I finished writing my whole pipeline, I should have more complete by next weeek." />
+    <MESSAGE value="categorizer.py created and working, need to implement it into processor and make changes to dataset. Also got Ollama working" />
+    <option name="LAST_COMMIT_MESSAGE" value="categorizer.py created and working, need to implement it into processor and make changes to dataset. Also got Ollama working" />
   </component>
 </project>

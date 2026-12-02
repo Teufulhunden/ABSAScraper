@@ -19,6 +19,7 @@ cur.executescript("""
     
     CREATE TABLE IF NOT EXISTS workingdata (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
+        item TEXT,
         section TEXT,
         review TEXT,
         scores TEXT
@@ -42,7 +43,7 @@ data = requests.get(url, headers=headers, params=querystring).json()
 simplified = [{"rating": r["rating"], "text": r["text"], "date": r["date"]} for r in data["reviews"]]
 
 for r in data["reviews"]:
-    if date.fromisoformat(r["date"]) >= date.today() - timedelta(days=365): #sees if the posts are more than a year old change with user settings
+    if date.fromisoformat(r["date"]) >= date.today() - timedelta(days=2000): #sees if the posts are more than a year old change with user settings
         cur.execute(
             "INSERT INTO rawdata (review, rating, date) VALUES (?, ?, ?)",
             (r.get("text", ""), r.get("rating", ""), r.get("date", ""))
@@ -51,7 +52,6 @@ for r in data["reviews"]:
 df = pd.read_sql('SELECT rating FROM rawdata', con)
 df['rating'] = pd.to_numeric(df['rating'], errors='coerce')
 avg = df['rating'].mean()
-print(avg)
 
 con.commit()
 con.close()

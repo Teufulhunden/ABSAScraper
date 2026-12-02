@@ -27,8 +27,6 @@ Context: "{contexttext}"
     result = json.loads(response.response)
     return result["category"]
 
-target = "parfait"
-
 classpath = Path('C:\\Users\\Joseph\\Documents\\ABSAScraper\\Data\\spanclasses.json')
 txtpath = Path('C:\\Users\\Joseph\\Documents\\ABSAScraper\\Data\\changelog.txt')
 
@@ -36,15 +34,17 @@ with open(classpath, "r") as f:
     spanclasses = json.load(f)
 
 
-def getcategory(item, data, target):
-    for category, items in data.items():
-        if item in items:
+def getcategory(span, context=""):
+    for category, items in spanclasses.items():
+        if span in items:
             return category
-        else:
-            __ = generate(target, contexttext=item)
-            spanclasses[__].append(target)
-            with open(classpath, "w") as f:
-                json.dump(spanclasses, f, indent=4)
-            with open(txtpath, "a") as f:
-                f.write(f"On {datetime.now().isoformat()} user: {getpass.getuser()} added {target} to {__}\n")
-            return __
+
+    category = generate(span, context)
+    spanclasses[category].append(span)
+
+    with open(classpath, "w") as f:
+        json.dump(spanclasses, f, indent=4)
+    with open(txtpath, "a") as f:
+        f.write(f"On {datetime.now().isoformat()} user: {getpass.getuser()} added {span} to {category}\n")
+
+    return category
