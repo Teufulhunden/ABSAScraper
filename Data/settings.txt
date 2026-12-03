@@ -1,7 +1,0 @@
-[settings]
-aimodel = gemini-3.5-flash
-reviewlength = 
-aiindexing = False
-urls = []
-name = test
-

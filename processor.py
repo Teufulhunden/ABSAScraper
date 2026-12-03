@@ -1,7 +1,11 @@
 from categorizer import getcategory
 from setfit import AbsaModel
-import os, sqlite3, pandas as pd
+import os, sqlite3, pandas as pd, configparser
 from google import genai
+from pathlib import Path
+
+settings = configparser.ConfigParser(interpolation=None)
+settings.read(Path('C:\\Users\\Joseph\\Documents\\ABSAScraper\\Data\\settings.ini'))
 
 access_token = os.getenv("HF_token_key")
 genaikey = os.getenv("genai_key")
@@ -49,7 +53,7 @@ for section, items in genaidict.items():
                 tempscore.append(0)
             temp.append(review)
     interaction = client.interactions.create(
-        model="gemini-3.5-flash-lite",
+        model=settings['settings']['aimodel'],
         input=f"For all reviews in {temp}, what do people think about {section}",
         system_instruction=(
             "You are a precise summarization assistant. Summarize only the facts "

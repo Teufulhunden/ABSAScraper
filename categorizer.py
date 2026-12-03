@@ -1,6 +1,9 @@
-import json, ollama, getpass
+import json, ollama, getpass, configparser
 from pathlib import Path
 from datetime import datetime
+
+settings = configparser.ConfigParser(interpolation=None)
+settings.read(Path('C:\\Users\\Joseph\\Documents\\ABSAScraper\\Data\\settings.ini'))
 
 def generate(target, contexttext):
     schema = {
@@ -42,9 +45,10 @@ def getcategory(span, context=""):
     category = generate(span, context)
     spanclasses[category].append(span)
 
-    with open(classpath, "w") as f:
-        json.dump(spanclasses, f, indent=4)
-    with open(txtpath, "a") as f:
-        f.write(f"On {datetime.now().isoformat()} user: {getpass.getuser()} added {span} to {category}\n")
+    if settings['settings']['aiindexing'] == True:
+        with open(classpath, "w") as f:
+            json.dump(spanclasses, f, indent=4)
+        with open(txtpath, "a") as f:
+            f.write(f"On {datetime.now().isoformat()} user: {getpass.getuser()} added {span} to {category}\n")
 
     return category
