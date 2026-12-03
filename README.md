@@ -1,4 +1,4 @@
-# Business Review ABSA Analyzer
+# ABSA Restaurant Insight Scraper
 
 A tool that collects Yelp business reviews and applies Aspect-Based Sentiment Analysis (ABSA) to process information to aid in generating actionable business reports.
 
