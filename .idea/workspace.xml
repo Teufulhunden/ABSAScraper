@@ -4,17 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6cebb4c5-7b62-4f2e-b926-7a478e1549ab" name="Changes" comment="Almost done finished pipeline now getting entire thing strung together + polishing frontend">
-      <change afterPath="$PROJECT_DIR$/Testing And Debugging/moretest.py" afterDir="false" />
+    <list default="true" id="6cebb4c5-7b62-4f2e-b926-7a478e1549ab" name="Changes" comment="Errors, doing something">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Data/settings.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Testing And Debugging/configscripts.py" beforeDir="false" afterPath="$PROJECT_DIR$/Testing And Debugging/configscripts.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/categorizer.py" beforeDir="false" afterPath="$PROJECT_DIR$/categorizer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ABSA.db" beforeDir="false" afterPath="$PROJECT_DIR$/ABSA.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data/settings.ini" beforeDir="false" afterPath="$PROJECT_DIR$/Data/settings.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Testing And Debugging/moretest.py" beforeDir="false" afterPath="$PROJECT_DIR$/Testing And Debugging/moretest.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/exporter.py" beforeDir="false" afterPath="$PROJECT_DIR$/exporter.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/extractor.py" beforeDir="false" afterPath="$PROJECT_DIR$/extractor.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/processor.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,25 +58,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.ABSAModelTraining.executor": "Run",
-    "Python.categorizer.executor": "Run",
-    "Python.configscripts.executor": "Run",
-    "Python.exporter.executor": "Run",
-    "Python.extractor.executor": "Run",
-    "Python.frontend.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.moretest.executor": "Run",
-    "Python.processor.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/Joseph/Documents/ABSAScraper/Data"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.ABSAModelTraining.executor&quot;: &quot;Run&quot;,
+    &quot;Python.categorizer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.configscripts.executor&quot;: &quot;Run&quot;,
+    &quot;Python.exporter.executor&quot;: &quot;Run&quot;,
+    &quot;Python.extractor.executor&quot;: &quot;Run&quot;,
+    &quot;Python.frontend.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.moretest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.processor.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Joseph/Documents/ABSAScraper/Data&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Joseph\Documents\ABSAScraper\Data" />
@@ -151,7 +149,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796172343222</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Errors, doing something">
+      <option name="closed" value="true" />
+      <created>1796261641588</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796261641588</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -171,6 +177,7 @@
     <MESSAGE value="Model training succeeded I believe; however, it is all pre made stuff. I'll go again with a self-made database. ABSA DB is on there and I finished writing my whole pipeline, I should have more complete by next weeek." />
     <MESSAGE value="categorizer.py created and working, need to implement it into processor and make changes to dataset. Also got Ollama working" />
     <MESSAGE value="Almost done finished pipeline now getting entire thing strung together + polishing frontend" />
-    <option name="LAST_COMMIT_MESSAGE" value="Almost done finished pipeline now getting entire thing strung together + polishing frontend" />
+    <MESSAGE value="Errors, doing something" />
+    <option name="LAST_COMMIT_MESSAGE" value="Errors, doing something" />
   </component>
 </project>

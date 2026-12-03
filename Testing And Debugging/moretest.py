@@ -1,7 +1,6 @@
-import requests, sqlite3, configparser, os, pandas as pd
-from pathlib import Path
+import sqlite3, subprocess, sys
 
-settings = configparser.ConfigParser(interpolation=None)
-settings.read(Path('C:\\Users\\Joseph\\Documents\\ABSAScraper\\Data\\settings.ini'))
-
-print(settings.sections())
+subprocess.run([sys.executable, "processor.py"])
+con = sqlite3.connect(r"C:\Users\Joseph\Documents\ABSAScraper\\Data\ABSA.db")
+print(con.execute("SELECT COUNT(*) FROM rawdata").fetchall())
+con.close()

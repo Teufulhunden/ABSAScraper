@@ -31,7 +31,7 @@ if st.session_state.view == "gather":
         ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.8-flash-lite"]
     )
     is_on = st.toggle("Dynamic AI Section Indexing", value=False)
-    length = st.text_input("How long would you like the reviews to go back to (weeks)?", placeholder="4")
+    length = st.text_input("How long would you like the reviews to go back to (months)?", placeholder="6")
     name = st.text_input("What will we title this run? (lowercase and no spaces)", placeholder="generic_resturant_test")
 
     if "urls" not in st.session_state:

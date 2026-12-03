@@ -1,11 +1,10 @@
-import requests, sqlite3, configparser, os, pandas as pd
+import requests, sqlite3, configparser, os, pandas as pd, ast
 from datetime import date, timedelta
 from pathlib import Path
 
 settings = configparser.ConfigParser(interpolation=None)
 settings.read(Path('C:\\Users\\Joseph\\Documents\\ABSAScraper\\Data\\settings.ini'))
-
-kl = [u.strip() for u in settings['settings']['urls'].split(',') if u.strip()]
+kl = ast.literal_eval(settings['settings']['urls'])
 
 #forming the database
 con = sqlite3.connect("ABSA.db")
@@ -44,10 +43,10 @@ for item in kl:
     url = item
     querystring = {"business":url,"sort_by":"newest","page_size":"49"}
     headers = {"API-Key": os.getenv("omkar_api_key")}
-    data = requests.get(url, headers=headers, params=querystring).json()
+    data = requests.get("https://yelp-scraper.omkar.cloud/businesses/reviews", headers=headers, params=querystring).json()
     simplified = [{"rating": r["rating"], "text": r["text"], "date": r["date"]} for r in data["reviews"]]
     for r in data["reviews"]:
-        if date.fromisoformat(r["date"]) >= date.today() - timedelta(days=(float(settings['settings']['reviewlength'])*7)):
+        if date.fromisoformat(r["date"]) >= date.today() - timedelta(days=(float(settings['settings']['reviewlength'])*30)):
             cur.execute(
                 "INSERT INTO rawdata (review, rating, date) VALUES (?, ?, ?)",
                 (r.get("text", ""), r.get("rating", ""), r.get("date", ""))
